@@ -4,6 +4,7 @@
 This project demonstrates how to predict Apple’s stock price (AAPL) using Linear Regression. Historical stock data is fetched with yfinance, preprocessed, and used to train a regression model.
 
 Features:
+
 Fetch historical stock data using yfinance
 
 Create new features like Previous Close and Moving Averages
@@ -19,7 +20,7 @@ Visualize actual vs predicted prices
 Allow user input for making predictions
 
 requirements:
-pandas
+pandas /n
 numpy
 scikit-learn
 matplotlib
