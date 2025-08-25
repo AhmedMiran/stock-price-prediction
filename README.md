@@ -19,7 +19,7 @@ Visualize actual vs predicted prices
 
 Allow user input for making predictions
 
-**requirements:**
+**requirements:** <br>
 pandas <br>
 numpy<br>
 scikit-learn<br>
