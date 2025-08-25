@@ -20,9 +20,9 @@ Visualize actual vs predicted prices
 Allow user input for making predictions
 
 requirements:
-pandas /n
-numpy
-scikit-learn
-matplotlib
-yfinance
-joblib
+pandas <br>
+numpy<br>
+scikit-learn<br>
+matplotlib<br>
+yfinance<br>
+joblib<br>
